@@ -1,238 +1,137 @@
 {
-  "generatedAt": "2026-12-03T07:21:02.600998+05:30",
-  "windowStart": "2026-12-02T15:30:00+05:30",
-  "windowEnd": "2026-12-03T07:21:02.600998+05:30",
+  "generatedAt": "2026-12-04T09:30:29.705761+05:30",
+  "windowStart": "2026-12-03T15:30:00+05:30",
+  "windowEnd": "2026-12-04T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 37,
+  "articleCount": 20,
   "articles": [
     {
-      "title": "Sandesh Shrivastava takes charge as DMRC Director ( works )",
-      "url": "https://dailypioneer.com/india/sandesh-shrivastava-takes-charge-as-dmrc-director-works",
-      "source": "dailypioneer.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
-    },
-    {
-      "title": "Why Warren Buffett largely stayed away from India booming economy",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+      "title": "Flipkart announces Esop buyback ; India braces for quantum shift",
+      "url": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms",
       "source": "economictimes.indiatimes.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "FarMart raises $35 million months after turning Ebitda profitable",
-      "url": "https://www.business-standard.com/companies/start-ups/farmart-raises-35-million-months-after-turning-ebitda-profitable-126120200810_1.html",
-      "source": "business-standard.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
-    },
-    {
-      "title": "Piramal Pharma Solutions ampliará su capacidad de fabricación de API en sus instalaciones de Digwal , India",
-      "url": "https://www.europapress.es/comunicados/internacional-00907/noticia-comunicado-piramal-pharma-solutions-ampliara-capacidad-fabricacion-api-instalaciones-digwal-india-20261203003302.html",
-      "source": "europapress.es",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
-    },
-    {
-      "title": "Can Encube Ethicals IPO deliver long - term growth for high - risk investors ?",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-encube-ethicals-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136396261.cms",
+      "title": "Avendus deal to spur cross - border M & A ties , boost Mizuho India investment banking push",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/avendus-deal-to-spur-cross-border-ma-ties-boost-mizuhos-india-investment-banking-push/articleshow/136432980.cms",
       "source": "economictimes.indiatimes.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "COMMENT | The art of holding office without being noticed",
-      "url": "https://www.malaysiakini.com/columns/890385-comment-the-art-of-holding-office-without-being-noticed",
-      "source": "malaysiakini.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "芯片流入中國 英偉達從否認轉徹查 一文看懂",
+      "url": "https://www.epochtimes.com/b5/26/12/3/n14900645.htm",
+      "source": "epochtimes.com",
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "Lessons on wealth , work , life from the financial philosophy of Warren Buffett",
-      "url": "https://www.hindustantimes.com/india-news/lessons-on-wealth-work-life-from-the-financial-philosophy-of-warren-buffett-101796259597452.html",
-      "source": "hindustantimes.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "Stocks in News : 3 दिन गिरने के बाद क्या आज संभलेगा मार्केट ? RBI करेगा रेपो रेट पर फैसला ; इन शेयरों पर रहेगी नजर - share market today flat start expected rbi policy and key stocks to watch",
+      "url": "https://www.jagran.com/business/share-market-share-market-today-flat-start-expected-rbi-policy-and-key-stocks-to-watch-40457294.html",
+      "source": "jagran.com",
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "How can Asia climate adaptation solutions attract capital at scale ?",
-      "url": "https://www.businesstimes.com.sg/opinion-features/how-can-asias-climate-adaptation-solutions-attract-capital-scale",
-      "source": "businesstimes.com.sg",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "TMC Transformers ( India ) IPO opens today : Should you apply or avoid ? Check ratings & reviews",
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/tmc-transformers-india-ipo-opens-today-should-you-apply-or-avoid-check-ratings-reviews-571159-2026-12-04",
+      "source": "businesstoday.in",
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "US emergency oil stockpile plunges to lows not seen since 1982",
-      "url": "https://www.wtxl.com/us-news/us-emergency-oil-stockpile-plunges-to-lows-not-seen-since-1982",
-      "source": "wtxl.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "大众被网友  催更  了 ： 方头捷达复活 ， 这回是认真的吗 ？- 新浪汽车",
+      "url": "https://k.sina.com.cn/article_6114761200_16c77d9f00270204hq.html",
+      "source": "k.sina.com.cn",
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "Saham LQ45 Masih Dibayangi Aksi Jual Asing , Simak Prospeknya di Tahun Depan",
-      "url": "https://insight.kontan.co.id/news/saham-lq45-masih-dibayangi-aksi-jual-asing-simak-prospeknya-di-tahun-depan",
-      "source": "insight.kontan.co.id",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "短剧时代 ： 潮水 、 实验与被看见的人",
+      "url": "https://news.ifeng.com/c/8yZkUv2jWLc",
+      "source": "news.ifeng.com",
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "Civeo Corporation Increases Revolving Credit Facility Capacity by $52 . 5 Million to $337 . 5 Million",
-      "url": "https://www.northernnews.ca/press-releases/business-wire/civeo-corporation-increases-revolving-credit-facility-capacity-by-52-5-million-to-337-5-million/",
-      "source": "northernnews.ca",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "RBI लगातार दूसरी बैठक में बढ़ा सकता है ब्याज दर : सुबह 10 बजे आएगा फैसला ; रेपो रेट 5 . 75 % पहुंचने का अनुमान , महंगाई अहम वजह - RBI Monetary Policy Decision | Repo Rate Hike Likely",
+      "url": "https://www.bhaskar.com/g/business/news/rbi-monetary-policy-decision-repo-rate-hike-sanjay-malhotra-139879633.html",
+      "source": "bhaskar.com",
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "Síndrome de Kessler : ¿ estamos construyendo nuestra propia jaula orbital ?",
-      "url": "https://www.telesurtv.net/sindrome-kessler-construyendo-jaula-orbital/",
-      "source": "telesurtv.net",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "对黄仁勋的修理 ， 拉开序幕了",
+      "url": "https://news.ifeng.com/c/8yZf0l67Pf9",
+      "source": "news.ifeng.com",
+      "firstSeenAt": "2026-12-04T08:00:00+05:30"
     },
     {
-      "title": "Punching Above Their Weight : What the Region and World Can Learn from the Republic of China ( Taiwan )",
-      "url": "https://zizonline.com/punching-above-their-weight-what-the-region-and-world-can-learn-from-the-republic-of-china-taiwan/",
-      "source": "zizonline.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "空气炸锅的执行标准查不到 ， 这件事比便宜一百块更要紧",
+      "url": "https://www.163.com/dy/article/LD9TR2RG051186CN.html",
+      "source": "163.com",
+      "firstSeenAt": "2026-12-04T07:00:00+05:30"
     },
     {
-      "title": "What next after the AI - led sell - off ?",
-      "url": "https://www.businesstimes.com.sg/opinion-features/what-next-after-ai-led-sell",
-      "source": "businesstimes.com.sg",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "2026年12月4日钛早 · 语音播报 - 钛媒体官方网站",
+      "url": "https://www.tmtpost.com/fm/8228036.html",
+      "source": "tmtpost.com",
+      "firstSeenAt": "2026-12-04T07:00:00+05:30"
     },
     {
-      "title": "理论月刊丨沈开艳 ： 人工智能产业化进程中的全球制造业分工与技术壁垒展望",
-      "url": "https://baijiahao.baidu.com/s?id=1883513495615248706",
-      "source": "baijiahao.baidu.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "【 钛晨报 】 AI  破解加密  传言吓跌比特币 ， 八巨头急推PQC ， 伯克利教授批  量子威胁论 ； 香港交易所 ： 不排除日后推行近全天候交易的可能性 ； 美国初请失业金人数降至1969年以来最低水平 - 钛媒体官方网站",
+      "url": "https://www.tmtpost.com/8227960.html",
+      "source": "tmtpost.com",
+      "firstSeenAt": "2026-12-04T07:00:00+05:30"
     },
     {
-      "title": "Civeo Corporation Increases Revolving Credit Facility Capacity by $52 . 5 Million to $337 . 5 Million",
-      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/civeo-corporation-increases-revolving-credit-facility-capacity-by-52-5-million-to-337-5-million/",
-      "source": "owensoundsuntimes.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "Send CSR money where it needed - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/send-csr-money-where-its-needed/article71773998.ece",
+      "source": "thehindubusinessline.com",
+      "firstSeenAt": "2026-12-04T07:00:00+05:30"
     },
     {
-      "title": "Ontario gas prices to jump Thursday and Friday : GTA forecast",
-      "url": "https://www.insidehalton.com/news/ontario-gas-price-prediction-for-dec-3-4/article_01144746-a525-5029-aaa4-188636b176ed.html",
-      "source": "insidehalton.com",
-      "firstSeenAt": "2026-12-03T07:00:00+05:30"
+      "title": "[ GAM ] BE 젠슨 황 돌아오자 18 % 폭등 ① AI 데이터센터 전력 독점 비결",
+      "url": "https://www.newspim.com/news/view/20261203000824",
+      "source": "newspim.com",
+      "firstSeenAt": "2026-12-04T07:00:00+05:30"
     },
     {
-      "title": "IIT million - rupee question : How much of that salary is assured",
-      "url": "https://www.livemint.com/education/iit-million-rupee-question-how-much-of-that-salary-is-assured-11796188731238.html",
-      "source": "livemint.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
+      "title": "Νέα παρέμβαση Τραμπ για τον Χουάνγκ : « Αν δεν βρεθεί κάτι επιβαρυντικό , να τερματιστεί η έρευνα »",
+      "url": "https://www.skai.gr/news/world/nea-paremvasi-tramp-gia-ton-xouangk-an-den-vrethei-kati-epivaryntiko-na-termatistei-i-erey",
+      "source": "skai.gr",
+      "firstSeenAt": "2026-12-04T07:00:00+05:30"
     },
     {
-      "title": "ਹਲਕਾਬੰਦੀ ਬਨਾਮ  ਇੰਡੀਆ  ਗੱਠਜੋੜ - Punjabi Tribune",
-      "url": "https://www.punjabitribuneonline.com/news/comment/constitution-132nd-amendment-bill-2026-passage-exposes-cracks-in-congress-led-india-bloc/",
-      "source": "punjabitribuneonline.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
+      "title": "入境游升温 文旅企业抢抓消费增量",
+      "url": "https://www.stcn.com/article/detail/4366048.html",
+      "source": "stcn.com",
+      "firstSeenAt": "2026-12-04T06:00:00+05:30"
     },
     {
-      "title": "Auction web sites Operate : Aggressive Bombay slot Pay , Repaid Time away & Pros",
-      "url": "https://www.15rounds.com/2026/12/02/auction-web-sites-operate-aggressive-bombay-slot-pay-repaid-time-away-pros/",
-      "source": "15rounds.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
+      "title": "Corporate Welfare : Is Government Favoritism Rigging the American Economy ?",
+      "url": "https://thyblackman.com/2026/12/03/corporate-welfare-government-favoritism-economic-inequality/",
+      "source": "thyblackman.com",
+      "firstSeenAt": "2026-12-04T06:00:00+05:30"
     },
     {
-      "title": "Inside India newsletter : Why frontier AI wont break India IT industry",
-      "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-      "source": "cnbc.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Bez automatizace bychom se dnes už neobešli , říká Ladislav Brázdil z firmy ZLKL",
-      "url": "https://archiv.hn.cz/c1-67968000-bez-automatizace-bychom-se-dnes-uz-neobesli-rika-ladislav-brazdil-z-firmy-zlkl",
-      "source": "archiv.hn.cz",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "La Jolla Playhouse 2027 - 28 Season - LA EPA ( 12 . 14 . 26 )",
-      "url": "https://playbill.com/job/la-jolla-playhouse-2027-28-season-la-epa-12-14-26/21200418-e489-4111-9846-1f18c126e4a8",
-      "source": "playbill.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Budoucnost strojírenství : sbližování AI a robotiky , data a autonomní systémy",
-      "url": "https://archiv.hn.cz/c1-67968020-budoucnost-strojirenstvi-sblizovani-ai-a-robotiky-data-a-autonomni-systemy",
-      "source": "archiv.hn.cz",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "英欧再  握手 ， 心结  能解吗 ？",
-      "url": "https://baijiahao.baidu.com/s?id=1883509756021462134",
-      "source": "baijiahao.baidu.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Risk of war in the Mediterranean , the League alarm pressing on the allies :  Kiev action is unacceptable",
-      "url": "https://www.odnako.org/risk-of-war-in-the-mediterranean-the-leagues-alarm-pressing-on-the-allies-kievs-action-is-unacceptable/",
-      "source": "odnako.org",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Omar Bula y el desgaste de la diplomacia colombiana",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/omar-bula-y-el-desgaste-de-la-diplomacia-colombiana/",
-      "source": "lasillavacia.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Snowflake Appoints Brad Floering as Chief Financial Officer",
-      "url": "https://financialpost.com/press-releases/business-wire/snowflake-appoints-brad-floering-as-chief-financial-officer/",
-      "source": "financialpost.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-      "url": "https://www.redandblack.com/international/china-and-north-korea-draw-closer-as-xi-and-kim-agree-to-deepen-cooperation/article_f4733931-504b-4445-87e8-286eb3c3fc44.html",
-      "source": "redandblack.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "俄柴油油轮放弃驶往纽约 ， 特朗普借俄燃料缓解能源紧张的计划受挫 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261203000114.html",
-      "source": "cfi.net.cn",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Giá dầu thế giới tăng 2 ngày liên tiếp",
-      "url": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-tang-2-ngay-lien-tiep-20261203065225128.htm",
-      "source": "dantri.com.vn",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "MNB : a monetáris tanács három tagja az alapkamat 25 bázispontos csökkentésére szavazott novemberben",
-      "url": "https://profitline.hu/mnb-a-monetaris-tanacs-harom-tagja-az-alapkamat-25-bazispontos-csokkentesere-szavazott-novemberben-493595",
-      "source": "profitline.hu",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Giá xăng dầu hôm nay 3 / 12 : Tiếp tục tăng",
-      "url": "https://baomoi.com/gia-xang-dau-hom-nay-3-12-tiep-tuc-tang-c56658493.epi",
-      "source": "baomoi.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Civeo Corporation Increases Revolving Credit Facility Capacity by $52 . 5 Million to $337 . 5 Million",
-      "url": "https://financialpost.com/press-releases/business-wire/civeo-corporation-increases-revolving-credit-facility-capacity-by-52-5-million-to-337-5-million/",
-      "source": "financialpost.com",
-      "firstSeenAt": "2026-12-03T06:00:00+05:30"
-    },
-    {
-      "title": "Venezuela Court Curbs Iron Miner Strike",
-      "url": "https://www.riotimesonline.com/venezuela-court-curbs-ferrominera-miners-strike/",
+      "title": "Embraer Aims for US$15 Billion in Sales",
+      "url": "https://www.riotimesonline.com/embraer-aims-for-us15-billion-in-sales/",
       "source": "riotimesonline.com",
-      "firstSeenAt": "2026-12-03T05:00:00+05:30"
+      "firstSeenAt": "2026-12-04T04:00:00+05:30"
     },
     {
-      "title": "Snowflake Appoints Brad Floering as Chief Financial Officer",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/business-wire/snowflake-appoints-brad-floering-as-chief-financial-officer/",
-      "source": "stratfordbeaconherald.com",
-      "firstSeenAt": "2026-12-03T05:00:00+05:30"
+      "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+      "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington/",
+      "source": "gx94radio.com",
+      "firstSeenAt": "2026-12-04T04:00:00+05:30"
     },
     {
-      "title": "A mundet Evropa të riarmatoset dhe njëkohësisht të heqë dorë nga karburantet fosile ?",
-      "url": "https://telegrafi.com/a-mundet-evropa-te-riarmatoset-dhe-njekohesisht-te-heqe-dore-nga-karburantet-fosile/",
-      "source": "telegrafi.com",
-      "firstSeenAt": "2026-12-03T05:00:00+05:30"
+      "title": "Nálam minden a játékokról szól – exkluzív interjú John Romeróval , az FPS műfaj atyjával",
+      "url": "https://www.gamekapocs.hu/cikk/5377/nalam_minden_a_jatekokrol_szol_exkluziv_interju_john_romeroval_az_fps_mufaj_atyjaval",
+      "source": "gamekapocs.hu",
+      "firstSeenAt": "2026-12-04T03:00:00+05:30"
     }
   ],
   "warnings": [
     "Query 1 failed: HTTP Error 429: Too Many Requests",
-    "Query 3 failed: HTTP Error 429: Too Many Requests"
+    "Query 3 failed: HTTP Error 429: Too Many Requests",
+    "Query 4 failed: HTTP Error 429: Too Many Requests"
   ],
   "notice": "Headlines and links only. Open the publisher source to verify details; coverage is not exhaustive."
 }
