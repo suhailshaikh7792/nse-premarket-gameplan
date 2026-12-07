@@ -1,137 +1,113 @@
 {
-  "generatedAt": "2026-12-04T09:30:29.705761+05:30",
-  "windowStart": "2026-12-03T15:30:00+05:30",
-  "windowEnd": "2026-12-04T08:30:00+05:30",
+  "generatedAt": "2026-12-07T18:24:24.297192+05:30",
+  "windowStart": "2026-12-04T15:30:00+05:30",
+  "windowEnd": "2026-12-07T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 20,
+  "articleCount": 16,
   "articles": [
     {
-      "title": "Flipkart announces Esop buyback ; India braces for quantum shift",
-      "url": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/flipkart-announces-esop-buyback-india-braces-for-quantum-shift/articleshow/136437495.cms",
-      "source": "economictimes.indiatimes.com",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "Giá xăng dầu chiều nay 6 / 12 : E10 RON95 và E5 RON92 chính thức  về bờ , Diesel đã rất gần đáy , giá đầy bình xe máy Suzuki",
+      "url": "https://www.techz.vn/178-1226-5-gia-xang-dau-chieu-nay-6-12-e10-ron95-va-e5-ron92-chinh-thuc-ve-bo-diesel-da-rat-gan-day-gia-day-binh-xe-may-suzuki-ylt719847.html",
+      "source": "techz.vn",
+      "firstSeenAt": "2026-12-06T21:30:00+05:30"
     },
     {
-      "title": "Avendus deal to spur cross - border M & A ties , boost Mizuho India investment banking push",
-      "url": "https://economictimes.indiatimes.com/industry/banking/finance/avendus-deal-to-spur-cross-border-ma-ties-boost-mizuhos-india-investment-banking-push/articleshow/136432980.cms",
-      "source": "economictimes.indiatimes.com",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "2027 m . rinkimai : jautrios temos ir politikų manipuliacijos",
+      "url": "https://www.delfi.lt/projektai/pulsas/demokratija/del-valdzios-purvini-zaidimai-esame-politines-kovos-irankiai-120342030",
+      "source": "delfi.lt",
+      "firstSeenAt": "2026-12-06T21:30:00+05:30"
     },
     {
-      "title": "芯片流入中國 英偉達從否認轉徹查 一文看懂",
-      "url": "https://www.epochtimes.com/b5/26/12/3/n14900645.htm",
-      "source": "epochtimes.com",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "Γεραπετρίτης : Η Ελλάδα ενισχύει τις συμμαχίες της και την αποτρεπτική της ισχύ",
+      "url": "https://www.euro2day.gr/news/politics/article/2383481/gerapetriths-h-ellada-enishyei-tis-symmahies-ths-k.html",
+      "source": "euro2day.gr",
+      "firstSeenAt": "2026-12-06T21:30:00+05:30"
     },
     {
-      "title": "Stocks in News : 3 दिन गिरने के बाद क्या आज संभलेगा मार्केट ? RBI करेगा रेपो रेट पर फैसला ; इन शेयरों पर रहेगी नजर - share market today flat start expected rbi policy and key stocks to watch",
-      "url": "https://www.jagran.com/business/share-market-share-market-today-flat-start-expected-rbi-policy-and-key-stocks-to-watch-40457294.html",
-      "source": "jagran.com",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "Bien sërish çmimet e naftës në bursa , në Kosovë lirimi po reflektohet ngadalë",
+      "url": "https://gazeta10.com/bien-serish-cmimet-e-naftes-ne-bursa-ne-kosove-lirimi-po-reflektohet-ngadale/",
+      "source": "gazeta10.com",
+      "firstSeenAt": "2026-12-06T21:30:00+05:30"
     },
     {
-      "title": "TMC Transformers ( India ) IPO opens today : Should you apply or avoid ? Check ratings & reviews",
-      "url": "https://www.businesstoday.in/markets/ipo-corner/story/tmc-transformers-india-ipo-opens-today-should-you-apply-or-avoid-check-ratings-reviews-571159-2026-12-04",
-      "source": "businesstoday.in",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "UAE Business : Gitex Dubai summit to focus on AI race , infrastructure and global security",
+      "url": "https://www.gdnonline.com:443/Details/1415018",
+      "source": "gdnonline.com",
+      "firstSeenAt": "2026-12-06T21:30:00+05:30"
     },
     {
-      "title": "大众被网友  催更  了 ： 方头捷达复活 ， 这回是认真的吗 ？- 新浪汽车",
-      "url": "https://k.sina.com.cn/article_6114761200_16c77d9f00270204hq.html",
-      "source": "k.sina.com.cn",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "S & 500 y 7 Magníficas en 2027 : ¿ Qué Papel Tiene la IA ?",
+      "url": "https://es.dailyforex.com/forex-articles/pronostico-sp500-y-7-magnificas-para-2027/252529",
+      "source": "es.dailyforex.com",
+      "firstSeenAt": "2026-12-06T21:30:00+05:30"
     },
     {
-      "title": "短剧时代 ： 潮水 、 实验与被看见的人",
-      "url": "https://news.ifeng.com/c/8yZkUv2jWLc",
-      "source": "news.ifeng.com",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "Lloyd List : Στους 10 ισχυρότερους της παγκόσμιας ναυτιλίας ο Βαγγέλης Μαρινάκης και η Μαρία Αγγελικούση - Lloyd List : stous 10 ischyroterous tis pagkosmias naftilias o vangelis marinakis kai i maria angelikousi",
+      "url": "https://www.inewsgr.com/93/Lloyds-List-stous-10-ischyroterous-tis-pagkosmias-naftilias-o-vangelis-marinakis-kai-i-maria-angelikousi.htm",
+      "source": "inewsgr.com",
+      "firstSeenAt": "2026-12-06T21:30:00+05:30"
     },
     {
-      "title": "RBI लगातार दूसरी बैठक में बढ़ा सकता है ब्याज दर : सुबह 10 बजे आएगा फैसला ; रेपो रेट 5 . 75 % पहुंचने का अनुमान , महंगाई अहम वजह - RBI Monetary Policy Decision | Repo Rate Hike Likely",
-      "url": "https://www.bhaskar.com/g/business/news/rbi-monetary-policy-decision-repo-rate-hike-sanjay-malhotra-139879633.html",
-      "source": "bhaskar.com",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "Σαουδική Αραβία εναντίον ΗΑΕ : Ο ακήρυχτος πόλεμος ισχύος των δύο « γιγάντων » του Κόλπου – Ανάλυση Bloomberg",
+      "url": "https://www.inewsgr.com/227/saoudiki-aravia-enantion-iae-o-akirychtos-polemos-ischyos-ton-dyo-giganton-tou-kolpou--analysi-Bloomberg.htm",
+      "source": "inewsgr.com",
+      "firstSeenAt": "2026-12-06T13:00:00+05:30"
     },
     {
-      "title": "对黄仁勋的修理 ， 拉开序幕了",
-      "url": "https://news.ifeng.com/c/8yZf0l67Pf9",
-      "source": "news.ifeng.com",
-      "firstSeenAt": "2026-12-04T08:00:00+05:30"
+      "title": "Tata sons feud shouldnt play out in public : Nirmala Sitharaman seeks Parsi community , corporate leader intervention",
+      "url": "https://www.hindustantimes.com/business/settle-it-indoors-nirmala-sitharaman-urges-parsi-elders-to-help-resolve-tata-sons-noel-tata-chandrasekaran-row-101796526311204.html",
+      "source": "hindustantimes.com",
+      "firstSeenAt": "2026-12-06T09:45:00+05:30"
     },
     {
-      "title": "空气炸锅的执行标准查不到 ， 这件事比便宜一百块更要紧",
-      "url": "https://www.163.com/dy/article/LD9TR2RG051186CN.html",
-      "source": "163.com",
-      "firstSeenAt": "2026-12-04T07:00:00+05:30"
+      "title": "Colombo Plan : Building the region common wealth of knowledge and opportunity | Print Edition",
+      "url": "https://www.sundaytimes.lk/261206/news/colombo-plan-building-the-regions-common-wealth-of-knowledge-and-opportunity-665997.html",
+      "source": "sundaytimes.lk",
+      "firstSeenAt": "2026-12-06T09:45:00+05:30"
     },
     {
-      "title": "2026年12月4日钛早 · 语音播报 - 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/fm/8228036.html",
+      "title": "银河证券钢铁行业2027年度策略 ： 需求有望触底回升 ， 静待业绩改善",
+      "url": "https://finance.jrj.com.cn/2026/12/06094559391994.shtml",
+      "source": "finance.jrj.com.cn",
+      "firstSeenAt": "2026-12-06T09:45:00+05:30"
+    },
+    {
+      "title": "The NSA Quantum Warning Should Change What The World Buys - OpEd",
+      "url": "https://www.eurasiareview.com/06122026-the-nsas-quantum-warning-should-change-what-the-world-buys-oped/",
+      "source": "eurasiareview.com",
+      "firstSeenAt": "2026-12-06T09:45:00+05:30"
+    },
+    {
+      "title": "从追问垄断到自证忠诚 ： 六场听证里的硅谷28年 - 钛媒体官方网站",
+      "url": "https://www.tmtpost.com/8229054.html",
       "source": "tmtpost.com",
-      "firstSeenAt": "2026-12-04T07:00:00+05:30"
+      "firstSeenAt": "2026-12-06T09:45:00+05:30"
     },
     {
-      "title": "【 钛晨报 】 AI  破解加密  传言吓跌比特币 ， 八巨头急推PQC ， 伯克利教授批  量子威胁论 ； 香港交易所 ： 不排除日后推行近全天候交易的可能性 ； 美国初请失业金人数降至1969年以来最低水平 - 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8227960.html",
-      "source": "tmtpost.com",
-      "firstSeenAt": "2026-12-04T07:00:00+05:30"
+      "title": "Collateral damage",
+      "url": "https://www.sundaytimes.lk/261206/business-times/collateral-damage-665701.html",
+      "source": "sundaytimes.lk",
+      "firstSeenAt": "2026-12-06T09:45:00+05:30"
     },
     {
-      "title": "Send CSR money where it needed - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/send-csr-money-where-its-needed/article71773998.ece",
-      "source": "thehindubusinessline.com",
-      "firstSeenAt": "2026-12-04T07:00:00+05:30"
+      "title": "Seylan Bank , ADB expand trade finance access",
+      "url": "https://www.sundaytimes.lk/261206/business-times/seylan-bank-adb-expand-trade-finance-access-665692.html",
+      "source": "sundaytimes.lk",
+      "firstSeenAt": "2026-12-06T09:45:00+05:30"
     },
     {
-      "title": "[ GAM ] BE 젠슨 황 돌아오자 18 % 폭등 ① AI 데이터센터 전력 독점 비결",
-      "url": "https://www.newspim.com/news/view/20261203000824",
-      "source": "newspim.com",
-      "firstSeenAt": "2026-12-04T07:00:00+05:30"
-    },
-    {
-      "title": "Νέα παρέμβαση Τραμπ για τον Χουάνγκ : « Αν δεν βρεθεί κάτι επιβαρυντικό , να τερματιστεί η έρευνα »",
-      "url": "https://www.skai.gr/news/world/nea-paremvasi-tramp-gia-ton-xouangk-an-den-vrethei-kati-epivaryntiko-na-termatistei-i-erey",
-      "source": "skai.gr",
-      "firstSeenAt": "2026-12-04T07:00:00+05:30"
-    },
-    {
-      "title": "入境游升温 文旅企业抢抓消费增量",
-      "url": "https://www.stcn.com/article/detail/4366048.html",
-      "source": "stcn.com",
-      "firstSeenAt": "2026-12-04T06:00:00+05:30"
-    },
-    {
-      "title": "Corporate Welfare : Is Government Favoritism Rigging the American Economy ?",
-      "url": "https://thyblackman.com/2026/12/03/corporate-welfare-government-favoritism-economic-inequality/",
-      "source": "thyblackman.com",
-      "firstSeenAt": "2026-12-04T06:00:00+05:30"
-    },
-    {
-      "title": "Embraer Aims for US$15 Billion in Sales",
-      "url": "https://www.riotimesonline.com/embraer-aims-for-us15-billion-in-sales/",
-      "source": "riotimesonline.com",
-      "firstSeenAt": "2026-12-04T04:00:00+05:30"
-    },
-    {
-      "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
-      "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington/",
-      "source": "gx94radio.com",
-      "firstSeenAt": "2026-12-04T04:00:00+05:30"
-    },
-    {
-      "title": "Nálam minden a játékokról szól – exkluzív interjú John Romeróval , az FPS műfaj atyjával",
-      "url": "https://www.gamekapocs.hu/cikk/5377/nalam_minden_a_jatekokrol_szol_exkluziv_interju_john_romeroval_az_fps_mufaj_atyjaval",
-      "source": "gamekapocs.hu",
-      "firstSeenAt": "2026-12-04T03:00:00+05:30"
+      "title": "От Черно море до Близкия изток : Доха чертае новата карта на сигурността",
+      "url": "https://www.standartnews.com/svyat/ot-cherno-more-do-blizkiya-iztok-doha-chertae-novata-karta-na-sigurnostta-655461.html",
+      "source": "standartnews.com",
+      "firstSeenAt": "2026-12-06T03:00:00+05:30"
     }
   ],
   "warnings": [
     "Query 1 failed: HTTP Error 429: Too Many Requests",
-    "Query 3 failed: HTTP Error 429: Too Many Requests",
-    "Query 4 failed: HTTP Error 429: Too Many Requests"
+    "Query 2 failed: HTTP Error 429: Too Many Requests",
+    "Query 3 failed: HTTP Error 429: Too Many Requests"
   ],
   "notice": "Headlines and links only. Open the publisher source to verify details; coverage is not exhaustive."
 }
