@@ -1,113 +1,17 @@
 {
-  "generatedAt": "2026-12-07T18:24:24.297192+05:30",
-  "windowStart": "2026-12-04T15:30:00+05:30",
-  "windowEnd": "2026-12-07T08:30:00+05:30",
+  "generatedAt": "2026-12-08T19:33:40.806496+05:30",
+  "windowStart": "2026-12-07T15:30:00+05:30",
+  "windowEnd": "2026-12-08T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 16,
-  "articles": [
-    {
-      "title": "Giá xăng dầu chiều nay 6 / 12 : E10 RON95 và E5 RON92 chính thức  về bờ , Diesel đã rất gần đáy , giá đầy bình xe máy Suzuki",
-      "url": "https://www.techz.vn/178-1226-5-gia-xang-dau-chieu-nay-6-12-e10-ron95-va-e5-ron92-chinh-thuc-ve-bo-diesel-da-rat-gan-day-gia-day-binh-xe-may-suzuki-ylt719847.html",
-      "source": "techz.vn",
-      "firstSeenAt": "2026-12-06T21:30:00+05:30"
-    },
-    {
-      "title": "2027 m . rinkimai : jautrios temos ir politikų manipuliacijos",
-      "url": "https://www.delfi.lt/projektai/pulsas/demokratija/del-valdzios-purvini-zaidimai-esame-politines-kovos-irankiai-120342030",
-      "source": "delfi.lt",
-      "firstSeenAt": "2026-12-06T21:30:00+05:30"
-    },
-    {
-      "title": "Γεραπετρίτης : Η Ελλάδα ενισχύει τις συμμαχίες της και την αποτρεπτική της ισχύ",
-      "url": "https://www.euro2day.gr/news/politics/article/2383481/gerapetriths-h-ellada-enishyei-tis-symmahies-ths-k.html",
-      "source": "euro2day.gr",
-      "firstSeenAt": "2026-12-06T21:30:00+05:30"
-    },
-    {
-      "title": "Bien sërish çmimet e naftës në bursa , në Kosovë lirimi po reflektohet ngadalë",
-      "url": "https://gazeta10.com/bien-serish-cmimet-e-naftes-ne-bursa-ne-kosove-lirimi-po-reflektohet-ngadale/",
-      "source": "gazeta10.com",
-      "firstSeenAt": "2026-12-06T21:30:00+05:30"
-    },
-    {
-      "title": "UAE Business : Gitex Dubai summit to focus on AI race , infrastructure and global security",
-      "url": "https://www.gdnonline.com:443/Details/1415018",
-      "source": "gdnonline.com",
-      "firstSeenAt": "2026-12-06T21:30:00+05:30"
-    },
-    {
-      "title": "S & 500 y 7 Magníficas en 2027 : ¿ Qué Papel Tiene la IA ?",
-      "url": "https://es.dailyforex.com/forex-articles/pronostico-sp500-y-7-magnificas-para-2027/252529",
-      "source": "es.dailyforex.com",
-      "firstSeenAt": "2026-12-06T21:30:00+05:30"
-    },
-    {
-      "title": "Lloyd List : Στους 10 ισχυρότερους της παγκόσμιας ναυτιλίας ο Βαγγέλης Μαρινάκης και η Μαρία Αγγελικούση - Lloyd List : stous 10 ischyroterous tis pagkosmias naftilias o vangelis marinakis kai i maria angelikousi",
-      "url": "https://www.inewsgr.com/93/Lloyds-List-stous-10-ischyroterous-tis-pagkosmias-naftilias-o-vangelis-marinakis-kai-i-maria-angelikousi.htm",
-      "source": "inewsgr.com",
-      "firstSeenAt": "2026-12-06T21:30:00+05:30"
-    },
-    {
-      "title": "Σαουδική Αραβία εναντίον ΗΑΕ : Ο ακήρυχτος πόλεμος ισχύος των δύο « γιγάντων » του Κόλπου – Ανάλυση Bloomberg",
-      "url": "https://www.inewsgr.com/227/saoudiki-aravia-enantion-iae-o-akirychtos-polemos-ischyos-ton-dyo-giganton-tou-kolpou--analysi-Bloomberg.htm",
-      "source": "inewsgr.com",
-      "firstSeenAt": "2026-12-06T13:00:00+05:30"
-    },
-    {
-      "title": "Tata sons feud shouldnt play out in public : Nirmala Sitharaman seeks Parsi community , corporate leader intervention",
-      "url": "https://www.hindustantimes.com/business/settle-it-indoors-nirmala-sitharaman-urges-parsi-elders-to-help-resolve-tata-sons-noel-tata-chandrasekaran-row-101796526311204.html",
-      "source": "hindustantimes.com",
-      "firstSeenAt": "2026-12-06T09:45:00+05:30"
-    },
-    {
-      "title": "Colombo Plan : Building the region common wealth of knowledge and opportunity | Print Edition",
-      "url": "https://www.sundaytimes.lk/261206/news/colombo-plan-building-the-regions-common-wealth-of-knowledge-and-opportunity-665997.html",
-      "source": "sundaytimes.lk",
-      "firstSeenAt": "2026-12-06T09:45:00+05:30"
-    },
-    {
-      "title": "银河证券钢铁行业2027年度策略 ： 需求有望触底回升 ， 静待业绩改善",
-      "url": "https://finance.jrj.com.cn/2026/12/06094559391994.shtml",
-      "source": "finance.jrj.com.cn",
-      "firstSeenAt": "2026-12-06T09:45:00+05:30"
-    },
-    {
-      "title": "The NSA Quantum Warning Should Change What The World Buys - OpEd",
-      "url": "https://www.eurasiareview.com/06122026-the-nsas-quantum-warning-should-change-what-the-world-buys-oped/",
-      "source": "eurasiareview.com",
-      "firstSeenAt": "2026-12-06T09:45:00+05:30"
-    },
-    {
-      "title": "从追问垄断到自证忠诚 ： 六场听证里的硅谷28年 - 钛媒体官方网站",
-      "url": "https://www.tmtpost.com/8229054.html",
-      "source": "tmtpost.com",
-      "firstSeenAt": "2026-12-06T09:45:00+05:30"
-    },
-    {
-      "title": "Collateral damage",
-      "url": "https://www.sundaytimes.lk/261206/business-times/collateral-damage-665701.html",
-      "source": "sundaytimes.lk",
-      "firstSeenAt": "2026-12-06T09:45:00+05:30"
-    },
-    {
-      "title": "Seylan Bank , ADB expand trade finance access",
-      "url": "https://www.sundaytimes.lk/261206/business-times/seylan-bank-adb-expand-trade-finance-access-665692.html",
-      "source": "sundaytimes.lk",
-      "firstSeenAt": "2026-12-06T09:45:00+05:30"
-    },
-    {
-      "title": "От Черно море до Близкия изток : Доха чертае новата карта на сигурността",
-      "url": "https://www.standartnews.com/svyat/ot-cherno-more-do-blizkiya-iztok-doha-chertae-novata-karta-na-sigurnostta-655461.html",
-      "source": "standartnews.com",
-      "firstSeenAt": "2026-12-06T03:00:00+05:30"
-    }
-  ],
+  "articleCount": 0,
+  "articles": [],
   "warnings": [
     "Query 1 failed: HTTP Error 429: Too Many Requests",
     "Query 2 failed: HTTP Error 429: Too Many Requests",
-    "Query 3 failed: HTTP Error 429: Too Many Requests"
+    "Query 3 failed: HTTP Error 429: Too Many Requests",
+    "Query 4 failed: HTTP Error 429: Too Many Requests"
   ],
   "notice": "Headlines and links only. Open the publisher source to verify details; coverage is not exhaustive."
 }
