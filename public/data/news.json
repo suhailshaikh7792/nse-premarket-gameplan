@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T21:40:07.879900+05:30",
-  "windowStart": "2026-12-08T15:30:00+05:30",
-  "windowEnd": "2026-12-09T08:30:00+05:30",
+  "generatedAt": "2026-12-10T23:23:16.836677+05:30",
+  "windowStart": "2026-12-09T15:30:00+05:30",
+  "windowEnd": "2026-12-10T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
