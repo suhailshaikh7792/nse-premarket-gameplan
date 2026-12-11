@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T23:23:16.836677+05:30",
-  "windowStart": "2026-12-09T15:30:00+05:30",
-  "windowEnd": "2026-12-10T08:30:00+05:30",
+  "generatedAt": "2026-12-12T00:41:04.139032+05:30",
+  "windowStart": "2026-12-11T15:30:00+05:30",
+  "windowEnd": "2026-12-12T00:41:04.139032+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
@@ -10,8 +10,7 @@
   "warnings": [
     "Query 1 failed: HTTP Error 429: Too Many Requests",
     "Query 2 failed: HTTP Error 429: Too Many Requests",
-    "Query 3 failed: HTTP Error 429: Too Many Requests",
-    "Query 4 failed: HTTP Error 429: Too Many Requests"
+    "Query 3 failed: HTTP Error 429: Too Many Requests"
   ],
   "notice": "Headlines and links only. Open the publisher source to verify details; coverage is not exhaustive."
 }
