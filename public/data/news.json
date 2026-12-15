@@ -1,141 +1,81 @@
 {
-  "generatedAt": "2026-12-15T00:18:22.569627+05:30",
-  "windowStart": "2026-12-14T15:30:00+05:30",
-  "windowEnd": "2026-12-15T00:18:22.569627+05:30",
+  "generatedAt": "2026-12-16T04:19:04.753557+05:30",
+  "windowStart": "2026-12-15T15:30:00+05:30",
+  "windowEnd": "2026-12-16T04:19:04.753557+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 21,
+  "articleCount": 11,
   "articles": [
     {
-      "title": "कनाडा से CEPA के बाद अमेरिका के साथ BTA ; भारत की इस दौड़ से इन देशों के पेट में होगा दर्द , नंबर - 1 पर चीन",
-      "url": "https://navbharattimes.indiatimes.com/business/business-news/india-canada-cepa-us-bta-impact-on-china-and-other-countries/articleshow/136735663.cms",
-      "source": "navbharattimes.indiatimes.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "US trade pact , FPI return to support manufacturing and MSMEs in 2027 : Kotak Neo Shripal Shah",
+      "url": "http://www.southeastasiapost.com/news/279505205/us-trade-pact-fpi-return-to-support-manufacturing-and-msmes-in-2027-kotak-neo-shripal-shah",
+      "source": "southeastasiapost.com",
+      "firstSeenAt": "2026-12-15T21:00:00+05:30"
     },
     {
-      "title": "ABD Diamonds Pvt . Ltd . Strengthens Its Position in the Global Lab - Grown Diamond Industry with Advanced CVD Manufacturing Capabilities",
-      "url": "http://www.neworleanssun.com/news/279503003/abd-diamonds-pvt-ltd-strengthens-its-position-in-the-global-lab-grown-diamond-industry-with-advanced-cvd-manufacturing-capabilities",
-      "source": "neworleanssun.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "勃肯2026财年净利润下降6 %， CEO坦言扩张过快 - 凤凰网发表于 财经新闻 - 论坛",
+      "url": "https://bbs.wenxuecity.com/financenews/35275.html",
+      "source": "bbs.wenxuecity.com",
+      "firstSeenAt": "2026-12-15T21:00:00+05:30"
     },
     {
-      "title": "Nabhdrishti Aerospace raises INR 77 crore pre - Series A to scale indigenous jet engine manufacturing",
-      "url": "http://www.israelherald.com/news/279502988/nabhdrishti-aerospace-raises-inr-77-crore-pre-series-a-to-scale-indigenous-jet-engine-manufacturing",
-      "source": "israelherald.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "Китайский спрос взвинтил стоимость российской нефти вдвое дороже « потолка » G7 | Москва",
+      "url": "https://fedpress.ru/news/77/energetics/3463998",
+      "source": "fedpress.ru",
+      "firstSeenAt": "2026-12-15T21:00:00+05:30"
     },
     {
-      "title": "ABD Diamonds Pvt . Ltd . Sets Sights on Global Growth with Plans for Retail Brand Launch and Flagship Showrooms",
-      "url": "http://www.israelherald.com/news/279502882/abd-diamonds-pvt-ltd-sets-sights-on-global-growth-with-plans-for-retail-brand-launch-and-flagship-showrooms",
-      "source": "israelherald.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "千里科技 ( 601777 ): 重庆千里科技股份有限公司关于2026年度日常关联交易执行情况及2027年度日常关联交易预计 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261215002940.html",
+      "source": "cfi.net.cn",
+      "firstSeenAt": "2026-12-15T21:00:00+05:30"
     },
     {
-      "title": "Nabhdrishti Aerospace raises INR 77 crore pre - Series A to scale indigenous jet engine manufacturing",
-      "url": "http://www.iranherald.com/news/279502988/nabhdrishti-aerospace-raises-inr-77-crore-pre-series-a-to-scale-indigenous-jet-engine-manufacturing",
-      "source": "iranherald.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "Turbine Control System Market worth $18 . 23 billion by 2031",
+      "url": "https://www.prnewswire.com/news-releases/turbine-control-system-market-worth-18-23-billion-by-2031--marketsandmarkets-302967615.html",
+      "source": "prnewswire.com",
+      "firstSeenAt": "2026-12-15T21:00:00+05:30"
     },
     {
-      "title": "Eetha Continues To Draw Maharashtra Audiences , Shraddha Kapoor Film Earns Rs . 84 Crore",
-      "url": "https://glamsham.com/boc/nboc-india/shraddha-kapoor-eetha-collects-rs-84-crore-in-10-days/",
-      "source": "glamsham.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "Cenové stropy na paliva ve středu opět klesnou , benzin se přiblíží 39 Kč / l",
+      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-ve-stredu-opet-klesnou-benzin-se-priblizi-39-kcl/2915416",
+      "source": "ceskenoviny.cz",
+      "firstSeenAt": "2026-12-15T21:00:00+05:30"
     },
     {
-      "title": "India largest airline cancels nearly 300 flights after Microsoft outage",
-      "url": "http://www.newyorkstatesman.com/news/279502962/india-largest-airline-cancels-nearly-300-flights-after-microsoft-outage",
-      "source": "newyorkstatesman.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
+      "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
+      "source": "kenyastar.com",
+      "firstSeenAt": "2026-12-15T17:15:00+05:30"
     },
     {
-      "title": "Top 10 Market Research Companies in India : 2027 Edition",
-      "url": "http://www.newyorkstatesman.com/news/279503147/top-10-market-research-companies-in-india-2027-edition",
-      "source": "newyorkstatesman.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
+      "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
+      "source": "ianslive.in",
+      "firstSeenAt": "2026-12-15T17:15:00+05:30"
     },
     {
-      "title": "Tata Sons listing : All eyes on Tata Trusts as battle for 75 % vote heats up",
-      "url": "https://www.business-standard.com/companies/news/tata-sons-listing-all-eyes-on-tata-trusts-as-battle-for-75-vote-heats-up-126121401395_1.html",
-      "source": "business-standard.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "Ramkrishna Forgings shares hit fresh 52 - week high ; here the key trigger",
+      "url": "https://www.moneycontrol.com/news/business/markets/ramkrishna-forgings-shares-hit-fresh-52-week-high-here-s-the-key-trigger-14104549.html",
+      "source": "moneycontrol.com",
+      "firstSeenAt": "2026-12-15T17:15:00+05:30"
     },
     {
-      "title": "India in strong position to leverage global markets : USISPF President Mukesh Aghi enthusiastic of India - US trade deal",
-      "url": "https://news.webindia123.com/news/Articles/Business/20261214/4532734.html",
-      "source": "news.webindia123.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "Ceny miedzi są najniższe od roku . Fed trzęsie rynkiem",
+      "url": "https://www.wnp.pl/przemysl/ceny-miedzi-najnizsze-od-roku-rynek-obawia-sie-dalszych-podwyzek-stop-w-usa,1129955.html",
+      "source": "wnp.pl",
+      "firstSeenAt": "2026-12-15T17:15:00+05:30"
     },
     {
-      "title": "Κεφαλογιάννη : Σε τροχιά νέου ρεκόρ ο ελληνικός τουρισμός με έσοδα 25 , 5 δισ . ευρώ το 2026",
-      "url": "https://sofokleousin.gr/tourismos/kefalogianni-se-troxia-neou-rekor-o-ellinikos-tourismos-me-esoda-",
-      "source": "sofokleousin.gr",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "India largest airline cancels nearly 300 flights after Microsoft outage",
-      "url": "http://www.neworleanssun.com/news/279502962/india-largest-airline-cancels-nearly-300-flights-after-microsoft-outage",
-      "source": "neworleanssun.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "ABD Diamonds Pvt . Ltd . Strengthens Its Position in the Global Lab - Grown Diamond Industry with Advanced CVD Manufacturing Capabilities",
-      "url": "http://www.israelherald.com/news/279503003/abd-diamonds-pvt-ltd-strengthens-its-position-in-the-global-lab-grown-diamond-industry-with-advanced-cvd-manufacturing-capabilities",
-      "source": "israelherald.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "India needs a new resilient supply chain playbook with Japan",
-      "url": "https://www.business-standard.com/opinion/columns/india-needs-a-new-resilient-supply-chain-playbook-with-japan-126121401442_1.html",
-      "source": "business-standard.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "Nabhdrishti Aerospace raises INR 77 crore pre - Series A to scale indigenous jet engine manufacturing",
-      "url": "http://www.neworleanssun.com/news/279502988/nabhdrishti-aerospace-raises-inr-77-crore-pre-series-a-to-scale-indigenous-jet-engine-manufacturing",
-      "source": "neworleanssun.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "„ Фолксваген  го загуби спорот во Индија , му се закануваат огромни казни – Курир",
-      "url": "https://kurir.mk/vesti/svet/folksvagen-go-zagubi-sporot-vo-indija-mu-se-zakanuvaat-ogromni-kazni/",
-      "source": "kurir.mk",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "ABD Diamonds Pvt . Ltd . Sets Sights on Global Growth with Plans for Retail Brand Launch and Flagship Showrooms",
-      "url": "http://www.iranherald.com/news/279502882/abd-diamonds-pvt-ltd-sets-sights-on-global-growth-with-plans-for-retail-brand-launch-and-flagship-showrooms",
-      "source": "iranherald.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "Egypt Plans US$50 Million Battery Factory",
-      "url": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
-      "source": "riotimesonline.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "ABD Diamonds Pvt . Ltd . Strengthens Its Position in the Global Lab - Grown Diamond Industry with Advanced CVD Manufacturing Capabilities",
-      "url": "http://www.iranherald.com/news/279503003/abd-diamonds-pvt-ltd-strengthens-its-position-in-the-global-lab-grown-diamond-industry-with-advanced-cvd-manufacturing-capabilities",
-      "source": "iranherald.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "अब दिल्ली से सैन फ्रांसिस्को की सीधी उड़ान , एअर इंडिया के बेड़े में देश का पहला एयरबस ए350 - 1000 विमान शामिल - civil aviation minister unveils first airbus a350 1000 for air india boosting direct san francisco flights",
-      "url": "https://www.jagran.com/delhi/new-delhi-city-civil-aviation-minister-unveils-first-airbus-a350-1000-for-air-india-boosting-direct-san-francisco-flights-40468899.html",
-      "source": "jagran.com",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
-    },
-    {
-      "title": "Ketch tops G2 privacy rankings with record badge haul",
-      "url": "https://itbrief.co.nz/story/ketch-tops-g2-privacy-rankings-with-record-badge-haul",
-      "source": "itbrief.co.nz",
-      "firstSeenAt": "2026-12-14T23:15:00+05:30"
+      "title": "Ghana : Ga Community Bank PLC Crosses Gh¢200 Million in Assets",
+      "url": "https://allafrica.com/stories/202612150351.html",
+      "source": "allafrica.com",
+      "firstSeenAt": "2026-12-15T17:15:00+05:30"
     }
   ],
   "warnings": [
-    "Query 3 failed: HTTP Error 429: Too Many Requests",
+    "Query 2 failed: HTTP Error 429: Too Many Requests",
     "Query 4 failed: HTTP Error 429: Too Many Requests"
   ],
   "notice": "Headlines and links only. Open the publisher source to verify details; coverage is not exhaustive."
