@@ -1,81 +1,16 @@
 {
-  "generatedAt": "2026-12-16T04:19:04.753557+05:30",
+  "generatedAt": "2026-12-16T19:34:09.661068+05:30",
   "windowStart": "2026-12-15T15:30:00+05:30",
-  "windowEnd": "2026-12-16T04:19:04.753557+05:30",
+  "windowEnd": "2026-12-16T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 11,
-  "articles": [
-    {
-      "title": "US trade pact , FPI return to support manufacturing and MSMEs in 2027 : Kotak Neo Shripal Shah",
-      "url": "http://www.southeastasiapost.com/news/279505205/us-trade-pact-fpi-return-to-support-manufacturing-and-msmes-in-2027-kotak-neo-shripal-shah",
-      "source": "southeastasiapost.com",
-      "firstSeenAt": "2026-12-15T21:00:00+05:30"
-    },
-    {
-      "title": "勃肯2026财年净利润下降6 %， CEO坦言扩张过快 - 凤凰网发表于 财经新闻 - 论坛",
-      "url": "https://bbs.wenxuecity.com/financenews/35275.html",
-      "source": "bbs.wenxuecity.com",
-      "firstSeenAt": "2026-12-15T21:00:00+05:30"
-    },
-    {
-      "title": "Китайский спрос взвинтил стоимость российской нефти вдвое дороже « потолка » G7 | Москва",
-      "url": "https://fedpress.ru/news/77/energetics/3463998",
-      "source": "fedpress.ru",
-      "firstSeenAt": "2026-12-15T21:00:00+05:30"
-    },
-    {
-      "title": "千里科技 ( 601777 ): 重庆千里科技股份有限公司关于2026年度日常关联交易执行情况及2027年度日常关联交易预计 - CFi . CN 中财网",
-      "url": "http://www.cfi.net.cn/p20261215002940.html",
-      "source": "cfi.net.cn",
-      "firstSeenAt": "2026-12-15T21:00:00+05:30"
-    },
-    {
-      "title": "Turbine Control System Market worth $18 . 23 billion by 2031",
-      "url": "https://www.prnewswire.com/news-releases/turbine-control-system-market-worth-18-23-billion-by-2031--marketsandmarkets-302967615.html",
-      "source": "prnewswire.com",
-      "firstSeenAt": "2026-12-15T21:00:00+05:30"
-    },
-    {
-      "title": "Cenové stropy na paliva ve středu opět klesnou , benzin se přiblíží 39 Kč / l",
-      "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-ve-stredu-opet-klesnou-benzin-se-priblizi-39-kcl/2915416",
-      "source": "ceskenoviny.cz",
-      "firstSeenAt": "2026-12-15T21:00:00+05:30"
-    },
-    {
-      "title": "No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
-      "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
-      "source": "kenyastar.com",
-      "firstSeenAt": "2026-12-15T17:15:00+05:30"
-    },
-    {
-      "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
-      "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
-      "source": "ianslive.in",
-      "firstSeenAt": "2026-12-15T17:15:00+05:30"
-    },
-    {
-      "title": "Ramkrishna Forgings shares hit fresh 52 - week high ; here the key trigger",
-      "url": "https://www.moneycontrol.com/news/business/markets/ramkrishna-forgings-shares-hit-fresh-52-week-high-here-s-the-key-trigger-14104549.html",
-      "source": "moneycontrol.com",
-      "firstSeenAt": "2026-12-15T17:15:00+05:30"
-    },
-    {
-      "title": "Ceny miedzi są najniższe od roku . Fed trzęsie rynkiem",
-      "url": "https://www.wnp.pl/przemysl/ceny-miedzi-najnizsze-od-roku-rynek-obawia-sie-dalszych-podwyzek-stop-w-usa,1129955.html",
-      "source": "wnp.pl",
-      "firstSeenAt": "2026-12-15T17:15:00+05:30"
-    },
-    {
-      "title": "Ghana : Ga Community Bank PLC Crosses Gh¢200 Million in Assets",
-      "url": "https://allafrica.com/stories/202612150351.html",
-      "source": "allafrica.com",
-      "firstSeenAt": "2026-12-15T17:15:00+05:30"
-    }
-  ],
+  "articleCount": 0,
+  "articles": [],
   "warnings": [
+    "Query 1 failed: HTTP Error 429: Too Many Requests",
     "Query 2 failed: HTTP Error 429: Too Many Requests",
+    "Query 3 failed: HTTP Error 429: Too Many Requests",
     "Query 4 failed: HTTP Error 429: Too Many Requests"
   ],
   "notice": "Headlines and links only. Open the publisher source to verify details; coverage is not exhaustive."
