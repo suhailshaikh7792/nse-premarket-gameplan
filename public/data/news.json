@@ -1,15 +1,194 @@
 {
-  "generatedAt": "2026-12-18T14:47:51.365551+05:30",
-  "windowStart": "2026-12-17T15:30:00+05:30",
-  "windowEnd": "2026-12-18T08:30:00+05:30",
+  "generatedAt": "2026-12-21T15:45:43.503218+05:30",
+  "windowStart": "2026-12-18T15:30:00+05:30",
+  "windowEnd": "2026-12-21T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 0,
-  "articles": [],
+  "articleCount": 30,
+  "articles": [
+    {
+      "title": "Bank dividend king : SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026 ?",
+      "url": "https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift",
+      "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
+      "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
+      "source": "businesstoday.in",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "JK Tyre big ₹6 , 000 crore bet : Production capacity to rise 25 % as EV and export plans take shape",
+      "url": "https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "After trade deal , PM Modi sets a new goal for India Inc : Make  Made in India  the world most trusted brand",
+      "url": "https://www.businesstoday.in/india/story/after-trade-deals-pm-modi-sets-a-new-goal-for-india-inc-make-made-in-india-the-worlds-most-trusted-brand-574589-2026-12-20",
+      "source": "businesstoday.in",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Delhi to create 123 - post GST executive cadre to tackle tax evasion and revenue loss : Details here",
+      "url": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Top 3 stocks to buy on Mon , Dec 21 : Stock market expert recommends Poly Medicure , ACI and Union Bank shares - Targets",
+      "url": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-on-mon-dec-21-stock-market-expert-recommends-poly-medicure-aci-and-union-bank-shares-targets-11797774921706.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Canada sees non - US exports rise as it diversifies global trade",
+      "url": "https://www.thenews.com.pk/latest/1428449-canada-sees-non-us-exports-rise-as-it-diversifies-global-trade",
+      "source": "thenews.com.pk",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Ownly to pass delivery costs to customers while keeping restaurant commissions at zero : Rapido co - founder",
+      "url": "https://www.livemint.com/companies/news/ownly-to-pass-delivery-costs-to-customers-while-keeping-restaurant-commissions-at-zero-rapido-cofounder-11797780828621.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Avengers : Doomsday  Leads Biggest Box Office Weekend Ever With $975 Million Global Opening",
+      "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/",
+      "source": "thewrap.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Ashok Khemka on Tukaram Mundhe tenure :  Political support  key to officers taking on powerful people",
+      "url": "https://www.livemint.com/news/india/ashok-khemka-on-tukaram-mundhe-s-tenure-political-support-key-to-officers-taking-on-powerful-people-11797784415107.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Government raises ₹60 , 262 cr through disinvestment in 2026 , highest in 8 years ; IDBI Bank sale emerges as biggest deal",
+      "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Vedanta Anil Agarwal plans ₹1 lakh crore investment in Bihar , pitches for state own IPL team",
+      "url": "https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Le Canada a augmenté ses exportations vers les pays autres que les États - Unis en 2026",
+      "url": "https://www.lerefletdulac.com/nouvelles-nationales/le-canada-a-augmente-ses-exportations-vers-les-pays-autres-que-les-etats-unis-en-2026/",
+      "source": "lerefletdulac.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "100 - year - old Sheikhpura Kothi gets Haryana farm stay licence : Why foreign tourists flock to this Hansi mansion",
+      "url": "https://www.livemint.com/news/india/100yearold-sheikhpura-kothi-gets-haryana-farm-stay-licence-why-foreign-tourists-flock-to-this-hansi-mansion-11797784532210.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Экс - глава института Ifo предложил способ преодолеть энергетический кризис в Германии",
+      "url": "https://1news.az/news/20261220203028764-Eks-glava-instituta-Ifo-predlozhil-sposob-preodolet-energeticheskii-krizis-v-Germanii",
+      "source": "1news.az",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "SEBI board may scrap additional FPI disclosures , halve SME IPO entry size",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
+      "source": "thehindubusinessline.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Le Canada a augmenté ses exportations vers les pays autres que les États - Unis en 2026",
+      "url": "https://www.granbyexpress.com/nouvelles-nationales/le-canada-a-augmente-ses-exportations-vers-les-pays-autres-que-les-etats-unis-en-2026/",
+      "source": "granbyexpress.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "40 tonnes of biscuits from Varanasi to Oman in a month : PM Modi explains the power of trade deals",
+      "url": "https://www.businesstoday.in/india/story/40-tonnes-of-biscuits-from-varanasi-to-oman-in-a-month-pm-modi-explains-the-power-of-trade-deals-574591-2026-12-20",
+      "source": "businesstoday.in",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "راقبوها طوال سبع سنوات .. أفعى عملاقة تفاجئ العلماء بسلوك يخالف توقعاتهم",
+      "url": "https://www.akhbarona.com/last/437926.html",
+      "source": "akhbarona.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Who is MA Siddique ? Meet IAS officer with AIR 2 in UPSC , set to become Tamil Nadu Chief Secretary",
+      "url": "https://www.livemint.com/news/india/who-is-ma-siddique-meet-ias-officer-with-air-2-in-upsc-set-to-become-tamil-nadu-chief-secretary-11797779114035.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Drum - Tidbit - Post Courier",
+      "url": "https://www.postcourier.com.pg/drum21-12-26/",
+      "source": "postcourier.com.pg",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
+      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court/",
+      "source": "fortune.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Çini kızdıran kıyafet : Dune 3  ün gösterimleri iptal edildi",
+      "url": "https://www.turkiyegazetesi.com.tr/magazin/cini-kizdiran-kiyafet-dune-3un-gosterimleri-iptal-edildi-1837160",
+      "source": "turkiyegazetesi.com.tr",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "بھارتی ایئرلائن کا ملازمین پر طیاروں کے اہم پرزے چوری کرکے فروخت کرنے کا الزام - World",
+      "url": "https://www.aaj.tv/news/30531245/indian-airline-accuses-employees-aircraft-parts-theft",
+      "source": "aaj.tv",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+      "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+      "source": "livemint.com",
+      "firstSeenAt": "2026-12-20T23:15:00+05:30"
+    },
+    {
+      "title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
+      "url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
+      "source": "niagarafallsreview.ca",
+      "firstSeenAt": "2026-12-20T17:45:00+05:30"
+    },
+    {
+      "title": "AI disruption could turn Indian IT firms into global AI deployment partners : Report",
+      "url": "http://www.japanherald.com/news/279514809/ai-disruption-could-turn-indian-it-firms-into-global-ai-deployment-partners-report",
+      "source": "japanherald.com",
+      "firstSeenAt": "2026-12-20T17:45:00+05:30"
+    },
+    {
+      "title": "МИД РФ представил странам БРИКС проект по освоению Мирового океана",
+      "url": "https://aif.ru/politics/mid-rf-predstavil-stranam-briks-proekt-po-osvoeniyu-mirovogo-okeana",
+      "source": "aif.ru",
+      "firstSeenAt": "2026-12-20T17:45:00+05:30"
+    },
+    {
+      "title": "India electronics exports could expand beyond smartphones under new trade deals : ESC",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261220/4535326.html",
+      "source": "news.webindia123.com",
+      "firstSeenAt": "2026-12-20T17:45:00+05:30"
+    }
+  ],
   "warnings": [
-    "Query 1 failed: HTTP Error 429: Too Many Requests",
-    "Query 2 failed: HTTP Error 429: Too Many Requests",
     "Query 3 failed: HTTP Error 429: Too Many Requests",
     "Query 4 failed: HTTP Error 429: Too Many Requests"
   ],
