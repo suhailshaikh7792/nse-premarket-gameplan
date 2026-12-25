@@ -1,165 +1,129 @@
 {
-  "generatedAt": "2026-12-24T15:27:58.651760+05:30",
-  "windowStart": "2026-12-23T15:30:00+05:30",
-  "windowEnd": "2026-12-24T08:30:00+05:30",
+  "generatedAt": "2026-12-25T15:31:18.958152+05:30",
+  "windowStart": "2026-12-24T15:30:00+05:30",
+  "windowEnd": "2026-12-25T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 25,
+  "articleCount": 19,
   "articles": [
     {
-      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-      "url": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-      "source": "philippinetimes.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "మహిళల ఆరోగ్యమే లక్ష్యంగా రూ . 10 కోట్ల కార్పస్ ఫండ్ ఏర్పాటు చేసి ..",
+      "url": "https://www.eenadu.net/telugu-news/women/some-interesting-facts-about-entrepreneur-and-shark-tank-india-judge-namita-thapar-in-telugu/6207/126234809",
+      "source": "eenadu.net",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "Going beyond incremental reform in corporate law - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/going-beyond-incremental-reform-in-corporate-law/article71849750.ece",
-      "source": "thehindubusinessline.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "source": "canoncitydailyrecord.com",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-      "url": "http://www.mexicostar.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-      "source": "mexicostar.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "SEBI proposes automated trading curbs for all UPSI events to tighten insider trading norms",
+      "url": "https://www.prokerala.com/news/articles/a1853254.html",
+      "source": "prokerala.com",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
-      "source": "thehindubusinessline.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
+      "url": "http://www.calcuttanews.net/news/279523076/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading",
+      "source": "calcuttanews.net",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-      "url": "http://www.neworleanssun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-      "source": "neworleanssun.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "source": "broomfieldenterprise.com",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-      "url": "http://www.cincinnatisun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-      "source": "cincinnatisun.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "ICICI Life launches India Leaders Advantage Fund , giving NRI customers an opportunity to invest in USD through GIFT City",
+      "url": "http://www.calcuttanews.net/news/279523018/icici-life-launches-india-leaders-advantage-fund-giving-nri-customers-an-opportunity-to-invest-in-usd-through-gift-city",
+      "source": "calcuttanews.net",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-      "url": "http://www.albuquerqueexpress.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-      "source": "albuquerqueexpress.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "Union Warned of Safety Lapses Before Chinakuri Mine Disaster That Claimed 50 Lives",
+      "url": "https://www.downtoearth.org.in/mining/do-not-call-this-an-accident-union-warned-of-safety-lapses-13-days-before-chinakuri-mine-disaster",
+      "source": "downtoearth.org.in",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-      "url": "http://www.srilankasource.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-      "source": "srilankasource.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
+      "url": "http://www.indiagazette.com/news/279523076/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading",
+      "source": "indiagazette.com",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
-      "url": "http://www.israelherald.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
-      "source": "israelherald.com",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+      "url": "http://www.goskagit.com/news/ap_business/some-retailers-cut-costs-to-avoid-holiday-price-hikes-that-might-turn-off-us-shoppers/article_987bf66c-97ef-54ae-b847-f96f03b4ab88.html",
+      "source": "goskagit.com",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "[ 특징주 ] 현대모비스 , 사업 구조 재편 · 로보틱스 성장 기대⋯3 % ↑",
-      "url": "https://www.etoday.co.kr/news/view/2664994",
-      "source": "etoday.co.kr",
-      "firstSeenAt": "2026-12-24T06:45:00+05:30"
+      "title": "Anttech Highlights Key Considerations for Businesses Selecting Digital Marketing Agencies in Kolkata",
+      "url": "http://www.calcuttanews.net/news/279523053/anttech-highlights-key-considerations-for-businesses-selecting-digital-marketing-agencies-in-kolkata",
+      "source": "calcuttanews.net",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "شركة إماراتية تستثمر 1 . 25 مليار دولار بقطاع الطاقة الهندي",
-      "url": "https://www.albayan.ae/economy/business/uae-economy/1573943",
-      "source": "albayan.ae",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "上海与长征 ： 一条纸上路",
+      "url": "https://newsghexport.shobserver.cn/html/baijiahao/2026/12/24/4117817.html",
+      "source": "newsghexport.shobserver.cn",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "source": "bangladeshsun.com",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.coloradohometownweekly.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "source": "coloradohometownweekly.com",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.jamaicantimes.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "source": "jamaicantimes.com",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "Rubics Realty builds championship ambitions for UP Dominators with record 67 lakh signing of Sujeet Kalkal",
+      "url": "http://www.parisguardian.com/news/279522564/rubics-realty-builds-championship-ambitions-for-up-dominators-with-record-67-lakh-signing-of-sujeet-kalkal",
+      "source": "parisguardian.com",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "Abu Dhabi IRH Global Trading to invest $1 . 25 B in energy unit of India Essar",
-      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/abu-dhabis-irh-global-trading-to-invest-125-b-in-energy-unit-of-indias-essar/",
-      "source": "hydrocarbonprocessing.com",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "Fruit - ripening chemical ethephon faces regulatory and legal scrutiny in India",
+      "url": "https://www.downtoearth.org.in/agriculture/fruit-ripening-chemical-ethephon-faces-regulatory-and-legal-scrutiny-in-india",
+      "source": "downtoearth.org.in",
+      "firstSeenAt": "2026-12-24T22:15:00+05:30"
     },
     {
-      "title": "Unveiling India Antibiotic Resistance Crisis : Superbugs , Sewers , and Environmental Challenges",
-      "url": "https://www.indiawaterportal.org/water-quality-and-pollution/waste-water-/superbugs-sewers-and-stories-we-dont-tell-the-unseen-routes-of-antibiotic-resistance-in-india",
-      "source": "indiawaterportal.org",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.reporterherald.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "source": "reporterherald.com",
+      "firstSeenAt": "2026-12-24T21:30:00+05:30"
     },
     {
-      "title": "اقتصاد العزم .. الإمارات نموذجاً عالمياً في المرونة والنمو والفرص",
-      "url": "https://www.albayan.ae/economy/business/uae-economy/1573962",
-      "source": "albayan.ae",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "1 जनवरी से बदल जाएंगे ऑनलाइन शॉपिंग के नियम , फर्जी छूट पर लगेगी लगाम - online shopping rules changing from 1st january 2027 no more fake discounts or dark patterns",
+      "url": "https://www.jagran.com/news/national-online-shopping-rules-changing-from-1st-january-2027-no-more-fake-discounts-or-dark-patterns-40480083.html",
+      "source": "jagran.com",
+      "firstSeenAt": "2026-12-24T21:30:00+05:30"
     },
     {
-      "title": "From Varanasi to Dragon : 10 Films Poised to Make Headlines in 2027",
-      "url": "https://www.filmfare.com/news/south/from-varanasi-to-dragon-10-films-poised-to-make-headlines-in-2027_-87876.html",
-      "source": "filmfare.com",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "India net FDI inflows recover to $42 mn in October on lower outflows",
+      "url": "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html",
+      "source": "business-standard.com",
+      "firstSeenAt": "2026-12-24T21:30:00+05:30"
     },
     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.batonrougepost.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "source": "batonrougepost.com",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
+      "title": "Девять суток без посадки . Как два пилота облетели весь земной шар и установили исторический рекорд",
+      "url": "https://life.ru/p/devyat-sutok-bez-posadki-kak-dva-pilota-obleteli-ves-zemnoy-shar-i-ustanovili",
+      "source": "life.ru",
+      "firstSeenAt": "2026-12-24T21:30:00+05:30"
     },
     {
-      "title": "King Advance Booking Collection Day 1 | King Today Advance Booking Collection ( December 23 , 2026 ) | King Total Advance Booking Collection Day 1 | King vs Drishyam 3 Advance Booking Collection Day 1 | King 3rd Highest Advance Booking Collection Day...",
-      "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-advance-booking-collection-day-1-srk-film-to-beat-drishyam-3-presales-will-it-surpass-ramayana-542147.html",
-      "source": "filmibeat.com",
-      "firstSeenAt": "2026-12-24T02:45:00+05:30"
-    },
-    {
-      "title": "How Pangram & other AI detectors mistake standard literacy & post - colonial English for bots",
-      "url": "https://hapakenya.com/2026/12/23/how-pangram-other-ai-detectors-mistake-standard-literacy-post-colonial-english-for-bots/",
-      "source": "hapakenya.com",
-      "firstSeenAt": "2026-12-23T20:00:00+05:30"
-    },
-    {
-      "title": "Bharat Cluster Ventures Invites Global Manufacturers to Join MAHA - GFC , Shaping India Next Manufacturing Revolution",
-      "url": "http://www.bignewsnetwork.com/news/279520831/bharat-cluster-ventures-invites-global-manufacturers-to-join-maha-gfc-shaping-india-next-manufacturing-revolution",
-      "source": "bignewsnetwork.com",
-      "firstSeenAt": "2026-12-23T20:00:00+05:30"
-    },
-    {
-      "title": "DS Jindal Group Launches New Steel Brand DSJ in Collaboration with Z9 Steel , Plans Pan - India Expansion",
-      "url": "http://www.bignewsnetwork.com/news/279520757/ds-jindal-group-launches-new-steel-brand-dsj-in-collaboration-with-z9-steel-plans-pan-india-expansion",
-      "source": "bignewsnetwork.com",
-      "firstSeenAt": "2026-12-23T20:00:00+05:30"
-    },
-    {
-      "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
-      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
-      "source": "sandiegouniontribune.com",
-      "firstSeenAt": "2026-12-23T20:00:00+05:30"
-    },
-    {
-      "title": "Indian  Gogglebox  in Works ,  Bigg Bos to Expand at Banijay Asia",
-      "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/",
-      "source": "variety.com",
-      "firstSeenAt": "2026-12-23T20:00:00+05:30"
-    },
-    {
-      "title": "Shriram Food Industry Limited IPO Opens on Monday , December 28 , 2026",
-      "url": "https://www.newsx.com/bl-news/shriram-food-industry-limited-ipo-opens-on-monday-december-28-2026-300855/",
-      "source": "newsx.com",
-      "firstSeenAt": "2026-12-23T20:00:00+05:30"
+      "title": "Azərbaycanın nəqliyyat sektorunda 2026 - cı ildə baş vermiş əsas hadisələrin icmalı",
+      "url": "https://az.trend.az/business/4261329.html",
+      "source": "az.trend.az",
+      "firstSeenAt": "2026-12-24T21:30:00+05:30"
     }
   ],
   "warnings": [
-    "Query 2 failed: HTTP Error 429: Too Many Requests",
+    "Query 1 failed: HTTP Error 429: Too Many Requests",
     "Query 3 failed: HTTP Error 429: Too Many Requests",
     "Query 4 failed: HTTP Error 429: Too Many Requests"
   ],
