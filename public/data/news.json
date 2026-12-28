@@ -1,129 +1,13 @@
 {
-  "generatedAt": "2026-12-25T15:31:18.958152+05:30",
-  "windowStart": "2026-12-24T15:30:00+05:30",
-  "windowEnd": "2026-12-25T08:30:00+05:30",
+  "generatedAt": "2026-12-28T16:29:44.836037+05:30",
+  "windowStart": "2026-12-25T15:30:00+05:30",
+  "windowEnd": "2026-12-28T08:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "provider": "GDELT DOC 2.0",
   "providerUrl": "https://www.gdeltproject.org/",
-  "articleCount": 19,
-  "articles": [
-    {
-      "title": "మహిళల ఆరోగ్యమే లక్ష్యంగా రూ . 10 కోట్ల కార్పస్ ఫండ్ ఏర్పాటు చేసి ..",
-      "url": "https://www.eenadu.net/telugu-news/women/some-interesting-facts-about-entrepreneur-and-shark-tank-india-judge-namita-thapar-in-telugu/6207/126234809",
-      "source": "eenadu.net",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
-      "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays/",
-      "source": "canoncitydailyrecord.com",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "SEBI proposes automated trading curbs for all UPSI events to tighten insider trading norms",
-      "url": "https://www.prokerala.com/news/articles/a1853254.html",
-      "source": "prokerala.com",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
-      "url": "http://www.calcuttanews.net/news/279523076/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading",
-      "source": "calcuttanews.net",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
-      "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
-      "source": "broomfieldenterprise.com",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "ICICI Life launches India Leaders Advantage Fund , giving NRI customers an opportunity to invest in USD through GIFT City",
-      "url": "http://www.calcuttanews.net/news/279523018/icici-life-launches-india-leaders-advantage-fund-giving-nri-customers-an-opportunity-to-invest-in-usd-through-gift-city",
-      "source": "calcuttanews.net",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Union Warned of Safety Lapses Before Chinakuri Mine Disaster That Claimed 50 Lives",
-      "url": "https://www.downtoearth.org.in/mining/do-not-call-this-an-accident-union-warned-of-safety-lapses-13-days-before-chinakuri-mine-disaster",
-      "source": "downtoearth.org.in",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "SEBI proposes wider automatic trading curbs to prevent insider trading",
-      "url": "http://www.indiagazette.com/news/279523076/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading",
-      "source": "indiagazette.com",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
-      "url": "http://www.goskagit.com/news/ap_business/some-retailers-cut-costs-to-avoid-holiday-price-hikes-that-might-turn-off-us-shoppers/article_987bf66c-97ef-54ae-b847-f96f03b4ab88.html",
-      "source": "goskagit.com",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Anttech Highlights Key Considerations for Businesses Selecting Digital Marketing Agencies in Kolkata",
-      "url": "http://www.calcuttanews.net/news/279523053/anttech-highlights-key-considerations-for-businesses-selecting-digital-marketing-agencies-in-kolkata",
-      "source": "calcuttanews.net",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "上海与长征 ： 一条纸上路",
-      "url": "https://newsghexport.shobserver.cn/html/baijiahao/2026/12/24/4117817.html",
-      "source": "newsghexport.shobserver.cn",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
-      "url": "https://www.coloradohometownweekly.com/2026/12/24/retailers-cost-cutting-holidays/",
-      "source": "coloradohometownweekly.com",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Rubics Realty builds championship ambitions for UP Dominators with record 67 lakh signing of Sujeet Kalkal",
-      "url": "http://www.parisguardian.com/news/279522564/rubics-realty-builds-championship-ambitions-for-up-dominators-with-record-67-lakh-signing-of-sujeet-kalkal",
-      "source": "parisguardian.com",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Fruit - ripening chemical ethephon faces regulatory and legal scrutiny in India",
-      "url": "https://www.downtoearth.org.in/agriculture/fruit-ripening-chemical-ethephon-faces-regulatory-and-legal-scrutiny-in-india",
-      "source": "downtoearth.org.in",
-      "firstSeenAt": "2026-12-24T22:15:00+05:30"
-    },
-    {
-      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
-      "url": "https://www.reporterherald.com/2026/12/24/retailers-cost-cutting-holidays/",
-      "source": "reporterherald.com",
-      "firstSeenAt": "2026-12-24T21:30:00+05:30"
-    },
-    {
-      "title": "1 जनवरी से बदल जाएंगे ऑनलाइन शॉपिंग के नियम , फर्जी छूट पर लगेगी लगाम - online shopping rules changing from 1st january 2027 no more fake discounts or dark patterns",
-      "url": "https://www.jagran.com/news/national-online-shopping-rules-changing-from-1st-january-2027-no-more-fake-discounts-or-dark-patterns-40480083.html",
-      "source": "jagran.com",
-      "firstSeenAt": "2026-12-24T21:30:00+05:30"
-    },
-    {
-      "title": "India net FDI inflows recover to $42 mn in October on lower outflows",
-      "url": "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html",
-      "source": "business-standard.com",
-      "firstSeenAt": "2026-12-24T21:30:00+05:30"
-    },
-    {
-      "title": "Девять суток без посадки . Как два пилота облетели весь земной шар и установили исторический рекорд",
-      "url": "https://life.ru/p/devyat-sutok-bez-posadki-kak-dva-pilota-obleteli-ves-zemnoy-shar-i-ustanovili",
-      "source": "life.ru",
-      "firstSeenAt": "2026-12-24T21:30:00+05:30"
-    },
-    {
-      "title": "Azərbaycanın nəqliyyat sektorunda 2026 - cı ildə baş vermiş əsas hadisələrin icmalı",
-      "url": "https://az.trend.az/business/4261329.html",
-      "source": "az.trend.az",
-      "firstSeenAt": "2026-12-24T21:30:00+05:30"
-    }
-  ],
+  "articleCount": 0,
+  "articles": [],
   "warnings": [
-    "Query 1 failed: HTTP Error 429: Too Many Requests",
     "Query 3 failed: HTTP Error 429: Too Many Requests",
     "Query 4 failed: HTTP Error 429: Too Many Requests"
   ],
